@@ -1,0 +1,164 @@
+:root {
+  --primary-color: hsl(240, 100%, 50%);
+  --Purple-100: hsl(254, 88%, 90%);
+  --Purple-500: hsl(256, 67%, 59%);
+  --Yellow-100: hsl(31, 66%, 93%);
+  --Yellow-500: hsl(39, 100%, 71%);
+  --White: hsl(0, 0%, 100%);
+  --Black: hsl(0, 0%, 7%)
+}
+
+.attribution{
+    font-size: 11px;
+    text-align: center;
+    color: hsl(228, 45%, 44%);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+body{
+    font-family: "DM Sans", sans-serif;
+    letter-spacing: -1px;
+    line-height: 1;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+h1 { 
+    font-size: 50px;
+    font-weight: 400;
+    color: var(--White); 
+}
+
+h2 { 
+    font-size: 35px;
+    font-weight: 500;
+    color: var(--White); 
+}
+
+h3 { 
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--Black);
+}
+
+h4 { 
+    font-size: 22px;
+    font-weight: 400;
+
+}
+
+.main-container{
+    display: grid;
+    gap: 2rem;
+}
+
+.card_title_highlight{
+    color: var(--Yellow-500);
+}
+
+.card_title_accent{
+    font-style: italic;
+}
+
+.card_title_accent_purple_500{
+    font-style: italic;
+    font-weight: 500;
+    color: var(--Purple-500);
+}
+
+.card_subtitle_yellow_100{
+    color: var(--Yellow-100);
+    font-size: 20px;
+}
+
+.card_title_number{
+    color: var(--Black);
+    font-weight: 500;
+}
+
+.card_title_black{
+    color: var(--Black);
+    font-weight: 600;
+}
+
+.img-stars{
+    width: 50%;
+}
+
+.img-multiple-platforms{
+    width: 100%;
+}
+
+.img-schedule{
+    width: 100%;
+    display: block;
+}
+
+.img-schedule-post{
+    width: 100%;
+}
+
+.img-followers{
+    width: 70%;
+}
+
+.img-audience-growth{
+    width: 60%;
+}
+
+.img-create-post{
+    width: 60%;
+}
+
+.img-ai-content{
+    width: 70%;
+}
+
+.card{
+    max-width: 100vw;
+    border-radius: 0.8rem;
+    padding: 1.2rem;
+    box-sizing: border-box;  
+}
+
+.card-purple,
+.card-lilac {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.card-purple{
+    background-color: var(--Purple-500);
+}
+
+.card-white{
+    background-color: var(--White);
+}
+
+.card-yellow{
+    background-color: var(--Yellow-500);
+}
+
+.card-lilac{
+    background-color: var(--Purple-100);
+    padding-top: 1rem;
+}
+
+.card-salmon{
+    background-color: var(--Yellow-100);
+    padding-top: 0.5rem;
+}
+
+.wrap-image{
+    width: 65%;
+    height: 146px;
+    overflow: hidden;
+}
+
+.bottom-border{
+    padding-bottom: 0;
+}
